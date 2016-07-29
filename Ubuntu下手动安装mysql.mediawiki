@@ -1,0 +1,7 @@
+# # # 背景
+个人电脑上ubuntu环境，通过apt-get套件，安装mysql非常方便，通常情况下能够一键顺利的安装成功，满足开发测试需求，但是在阿里云环境里，通过apt-get 安装并不能成功，不知道这算bug，还是受限了，所有在阿里云环境ubuntu环境下手动安装mysql
+# # # 下载包并解压 
+mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz，阿里云环境下，可以wget http://ftp.ntu.edu.tw/MySQL/Downloads/MySQL-5.6/mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz
+tar -xzvf mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz
+当前是root用户
+将mysql放到/usr/local/mysql目录下，mv mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz /usr/local/mysql
