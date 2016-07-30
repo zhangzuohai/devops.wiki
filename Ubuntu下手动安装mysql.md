@@ -4,10 +4,10 @@
 mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz，阿里云环境下，可以wget http://ftp.ntu.edu.tw/MySQL/Downloads/MySQL-5.6/mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz
 tar -xzvf mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz
 # 系统配置
-当前是root用户
-将mysql放到/opt/mysql目录下，mv mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz /opt/mysql
+## 解压，拷贝
+当前是root用户,将mysql放到/opt/mysql目录下，mv mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz /opt/mysql
 cp /opt/mysql/support-files/my-default.cnf   /opt/mysql/my.cnf
-修改my.cnf文件如下
+## 修改my.cnf文件如下
 [client]
 port            = 3306
 socket          = /opt/mysql/mysql.sock
