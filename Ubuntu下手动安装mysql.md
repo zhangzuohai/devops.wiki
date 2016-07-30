@@ -1,9 +1,9 @@
-=head1 背景
+# 背景
 个人电脑上ubuntu环境，通过apt-get套件，安装mysql非常方便，通常情况下能够一键顺利的安装成功，满足开发测试需求，但是在阿里云环境里，通过apt-get 安装并不能成功，不知道这算bug，还是受限了，所有在阿里云环境ubuntu环境下手动安装mysql
-=head1 下载包并解压 
+#下载包并解压 
 mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz，阿里云环境下，可以wget http://ftp.ntu.edu.tw/MySQL/Downloads/MySQL-5.6/mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz
 tar -xzvf mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz
-=head1 系统配置
+# 系统配置
 当前是root用户
 将mysql放到/opt/mysql目录下，mv mysql-5.6.13-linux-glibc2.5-x86_64.tar.gz /opt/mysql
 cp /opt/mysql/support-files/my-default.cnf   /opt/mysql/my.cnf
@@ -16,9 +16,6 @@ default-character-set=utf8
 socket          = /tmp/mysql.sock
 nice            = 0
 [mysqld]
-#
-# * Basic Settings
-#
 user            = mysql
 pid-file        = /opt/mysql/mysqld.pid
 socket          = /tmp/mysql.sock
@@ -28,15 +25,15 @@ datadir         = /opt/mysql/data
 tmpdir          = /tmp
 注意socket的路径应该是在/tmp目录下
 
-=head1 mysql用户及用户组
+# mysql用户及用户组
 添加系统mysql组和mysql用户：
 执行命令：groupadd mysql和useradd -r -g mysql mysql
 添加mysql的用户和用户组
 
-=head1 把mysql的安装目录授权给mysql用户
+# 把mysql的安装目录授权给mysql用户
 执行该命令chown -R mysql:mysql /opt/mysql
 
-=head1 关于ubuntu下移动mysql数据库文件
+# 关于ubuntu下移动mysql数据库文件
 由于/var分区空间小，于是想把mysql的数据库移动到/home下，这个很简单（对，群里人也都说很简单，大家都说很简单），google了一下一堆的文章，找了个比较权威的来搞，如下：
 
 http://database.51cto.com/art/200905/125833.htm 
